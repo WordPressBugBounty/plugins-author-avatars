@@ -3,8 +3,8 @@ Contributors: pbearne, bforchhammer
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=MZTZ5S8MGF75C&lc=CA&item_name=Wordpress%20Development%20%2f%20Paul%20Bearne&item_number=AuthorAvatarsList%20Plugin&currency_code=CAD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Tags: block, Avatar, Author, Image, Profile
 Requires at least: 6.1
-Tested up to: 7.1.0
-Stable tag: 2.2.2
+Tested up to: 7.2.0
+Stable tag: 2.2.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,9 @@ If you have added CSS to your theme you may have to update it for this upgrade (
 7. Advance Gutenberg blocks options
 
 == Changelog ==
+
+2.2.3
+Bumped WP VERSION
 
 2.2.2
 Security update: Upgrade to the latest version to fix stored XSS when displaying user email addresses with the [show_avatar] shortcode.
